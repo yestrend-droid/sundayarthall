@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FAF7F2;
+  --charcoal: #1C1C1E;
+  --gold: #C9A84C;
+  --gold-light: #E8D5A3;
+  --muted: #6B6B6B;
+  --border: #E5E0D8;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#C9A84C] text-white font-semibold px-6 py-3 rounded-sm hover:bg-[#b8943e] transition-colors disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+  }
+
+  .btn-outline {
+    @apply border border-[#C9A84C] text-[#C9A84C] font-semibold px-6 py-3 rounded-sm hover:bg-[#C9A84C] hover:text-white transition-colors cursor-pointer;
+  }
+
+  .btn-ghost {
+    @apply text-[#6B6B6B] font-medium px-4 py-2 hover:text-[#1C1C1E] transition-colors cursor-pointer;
+  }
+
+  .card {
+    @apply bg-white border border-[#E5E0D8] rounded-sm overflow-hidden;
+  }
+
+  .input-field {
+    @apply w-full border border-[#E5E0D8] rounded-sm px-4 py-3 text-[#1C1C1E] bg-white focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C] transition-colors;
+  }
+
+  .field-label {
+    @apply block text-sm font-medium text-[#6B6B6B] mb-1;
+  }
+
+  .section-title {
+    @apply text-3xl font-bold text-[#1C1C1E] tracking-tight;
+  }
+
+  .gold-bar {
+    @apply w-12 h-0.5 bg-[#C9A84C] my-4;
+  }
+}
